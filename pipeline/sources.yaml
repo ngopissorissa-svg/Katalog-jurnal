@@ -1,0 +1,32 @@
+# Daftar paket konten dan jurnal sumbernya.
+#
+# lisensi_default: lisensi yang tertulis di halaman jurnal (cc-by, cc-by-sa, cc-by-nc,
+#   cc-by-nc-sa, cc-by-nd, cc-by-nc-nd, cc0). Biarkan null sampai dicek manual; selama null,
+#   pipeline hanya memakai lisensi per artikel (field rights OAI / Unpaywall) dan tidak
+#   mengunduh PDF bila keduanya kosong.
+# oai_url: endpoint OAI-PMH OJS, biasanya <url-jurnal>/oai. Cek dengan ?verb=Identify.
+#
+# Dua jurnal di bawah adalah CONTOH. URL OAI dan lisensinya belum diverifikasi.
+
+packs:
+  - pack_id: studi-islam-id
+    nama: Studi Islam Indonesia
+    jurnal:
+      - nama: "Studia Islamika"
+        issn: "0215-0492"
+        url: "https://journal.uinjkt.ac.id/index.php/studia-islamika"
+        oai_url: "https://journal.uinjkt.ac.id/index.php/studia-islamika/oai"
+        bahasa: [en, id, ar]
+        lisensi_default: null
+        sinta_rank: 1
+      - nama: "Al-Jami'ah: Journal of Islamic Studies"
+        issn: "0126-012X"
+        url: "https://aljamiah.or.id/ajis"
+        oai_url: "https://aljamiah.or.id/ajis/oai"
+        bahasa: [en, id, ar]
+        lisensi_default: null
+        sinta_rank: 1
+
+  # Paket pilot berikutnya (isi 10-30 jurnal per paket di Fase 0):
+  # - pack_id: informatika-sinta12
+  # - pack_id: pendidikan
