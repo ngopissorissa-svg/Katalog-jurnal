@@ -1,0 +1,27 @@
+# Hasil build paket konten (didistribusikan lewat Releases/object storage, bukan git)
+packs/*
+!packs/.gitkeep
+
+# Data antara pipeline (JSONL, cache OAI, PDF unduhan)
+pipeline/data/
+pipeline/cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Android / editor
+app/**/build/
+.gradle/
+local.properties
+.idea/
+.vscode/
+.DS_Store
+*.keystore
+*.jks
